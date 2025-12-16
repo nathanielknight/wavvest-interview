@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "investorId": "1234",
+    "advisorId": "4567",
+    "type": "DocumentUpload",
+    "path": "/some/bucket/path/doc.pdf",
+    "name": "2024 Tax Return", 
+    "ts": "2025-12-16T18:32:42.017133"
+  },
+  {
+    "id": 2,
+    "investorId": "1234",
+    "type": "AccountFundsAdded",
+    "amount": "1234.50",
+    "currency": "USD",
+    "destinationAccount": "account-id-1",
+    "ts": "2025-12-16T18:32:42.017133",
+    "dismissedAt": "2025-12-16T18:32:42.017133"
+  },
+  {
+    "id": 3,
+    "investorId": "1234",
+    "advisorId": "4567",
+    "type": "AccountFundsAdded",
+    "amount": "1234.50",
+    "currency": "USD",
+    "destinationAccount": "account-id-1",
+    "ts": "2025-12-16T18:32:42.017133",
+    "dismissedAt": "2025-12-16T18:32:42.017133"
+  }
+]
